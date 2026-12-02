@@ -1,0 +1,21 @@
+{
+  "in_model_count": 1,
+  "in_model_failure_count": 0,
+  "in_model_success_count": 1,
+  "in_model_success_rate": 1.0,
+  "initial_n_starts": 8,
+  "noisy_non_exact_boundary_count": 0,
+  "noisy_non_exact_boundary_failure_count": 0,
+  "noisy_non_exact_boundary_success_count": 0,
+  "noisy_non_exact_boundary_success_rate": null,
+  "optimizer_gtol": 1e-12,
+  "retry_n_starts": 16,
+  "solver_evaluable_count": 1,
+  "solver_failure_count": 0,
+  "solver_success_count": 1,
+  "success_count": 1,
+  "success_rate": 1.0,
+  "total": 1,
+  "total_cases": 1,
+  "total_runtime_seconds": 15.74700079858303
+}

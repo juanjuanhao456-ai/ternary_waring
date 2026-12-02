@@ -1,0 +1,23 @@
+{
+  "benchmark": "ablation",
+  "case_count": 60,
+  "fixed_m": 3,
+  "fixed_n": 3,
+  "full_n_starts": 8,
+  "global_seed": 2033,
+  "max_m": 3,
+  "max_n": 3,
+  "n_starts": 8,
+  "no_pruning_available": false,
+  "output_dir": "results/reproduced/ablation",
+  "residual_tol": 1e-08,
+  "single_start_n_starts": 1,
+  "solver_seed_policy": "case_seed",
+  "variants": [
+    "full",
+    "single_start",
+    "fixed_grid",
+    "no_pruning"
+  ],
+  "workers": 1
+}

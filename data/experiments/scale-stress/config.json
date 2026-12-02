@@ -1,0 +1,31 @@
+{
+  "adaptive_multistart": true,
+  "benchmark": "scale-stress-v1",
+  "case_count": 80,
+  "case_filter_type": "full_manifest",
+  "case_id_hash": "e97f15f31ceeaf82a9739bfb916352b2a99649ed40a73716613b4c8fe6e5ae5b",
+  "case_timeout_seconds": 600.0,
+  "catalecticant_guided_pruning": true,
+  "execution_scope": "full",
+  "global_seed": 2050,
+  "initial_n_starts": 8,
+  "limit": null,
+  "max_m": 12,
+  "max_n": 12,
+  "n_starts": 8,
+  "optimizer_gtol": 1e-12,
+  "output_dir": "results/reproduced/scale-stress",
+  "planned_total": 80,
+  "profile_execution_modes": {
+    "A": "automatic_grid",
+    "B": "fixed_candidate_grid",
+    "C": "fixed_candidate_grid",
+    "D": "fixed_candidate_grid",
+    "E": "automatic_grid"
+  },
+  "residual_tol": 1e-08,
+  "retry_n_starts": null,
+  "search_bound_policy": "profile_fixed_candidate_grid_BCD_auto_grid_AE",
+  "solver_seed_policy": "case_seed",
+  "workers": 16
+}

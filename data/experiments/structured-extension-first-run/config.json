@@ -1,0 +1,21 @@
+{
+  "adaptive_multistart": true,
+  "benchmark": "structured-extension-v1",
+  "case_count": 1500,
+  "case_filter_type": null,
+  "case_id_hash": null,
+  "catalecticant_guided_pruning": true,
+  "global_seed": 2050,
+  "initial_n_starts": 8,
+  "limit": null,
+  "max_m": 6,
+  "max_n": 6,
+  "n_starts": 8,
+  "optimizer_gtol": 1e-08,
+  "output_dir": "results/reproduced/structured-extension-first-run",
+  "residual_tol": 1e-08,
+  "retry_n_starts": 16,
+  "search_bound_policy": "case_metadata",
+  "solver_seed_policy": "case_seed",
+  "workers": 16
+}

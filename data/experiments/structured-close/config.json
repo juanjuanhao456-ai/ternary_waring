@@ -1,0 +1,18 @@
+{
+  "adaptive_multistart": true,
+  "benchmark": "structured_large_v1",
+  "case_count": 40,
+  "case_filter_type": "case_id_file",
+  "case_id_hash": "67accb72dda9b21ee238701689413a555ae96d749f07a51a212daa9eaddc7011",
+  "catalecticant_guided_pruning": true,
+  "global_seed": 2040,
+  "limit": null,
+  "max_m": 5,
+  "max_n": 5,
+  "n_starts": 8,
+  "output_dir": "results/reproduced/structured-close",
+  "residual_tol": 1e-08,
+  "search_bound_policy": "case_metadata",
+  "solver_seed_policy": "case_seed",
+  "workers": 6
+}

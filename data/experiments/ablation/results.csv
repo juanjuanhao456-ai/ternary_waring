@@ -1,0 +1,241 @@
+case_id,structure_class,degree,planted_nnz,variant,available,success,selected_m,selected_n,recovered_nnz,polynomial_residual,runtime_seconds,rank_lower_bound,lower_bound_evaluable,rank_gap,certified_optimal,failure_reason
+dv_d03_shared_b_i0000,shared_b,3,2,full,True,True,1,2,2,4.861738271910703e-16,4.2713795602321625,2,True,0,True,
+dv_d03_shared_b_i0000,shared_b,3,2,single_start,True,True,1,2,2,4.020435293644853e-11,0.5652937479317188,2,True,0,True,
+dv_d03_shared_b_i0000,shared_b,3,2,fixed_grid,True,True,3,3,2,4.176371576290236e-16,1.1140225641429424,2,True,0,True,
+dv_d03_shared_b_i0000,shared_b,3,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_shared_b_i0001,shared_b,3,2,full,True,True,1,2,2,4.53068299647692e-16,14.506626885384321,2,True,0,True,
+dv_d03_shared_b_i0001,shared_b,3,2,single_start,True,True,1,3,2,4.0982986852935074e-16,2.296959288418293,2,True,0,True,
+dv_d03_shared_b_i0001,shared_b,3,2,fixed_grid,True,True,3,3,2,1.871106868216805e-16,5.074261698871851,2,True,0,True,
+dv_d03_shared_b_i0001,shared_b,3,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_shared_b_i0002,shared_b,3,3,full,True,True,1,2,2,1.789282799354894e-16,4.033610753715038,2,True,0,True,
+dv_d03_shared_b_i0002,shared_b,3,3,single_start,True,True,1,2,2,1.4132091428958547e-10,0.4661052003502846,2,True,0,True,
+dv_d03_shared_b_i0002,shared_b,3,3,fixed_grid,True,True,3,3,2,1.9131973342684561e-16,1.6453761756420135,2,True,0,True,
+dv_d03_shared_b_i0002,shared_b,3,3,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_shared_c_i0000,shared_c,3,2,full,True,True,2,1,2,1.862135447098534e-15,6.999704632908106,2,True,0,True,
+dv_d03_shared_c_i0000,shared_c,3,2,single_start,True,True,2,1,2,1.755418979827178e-11,0.6288914494216442,2,True,0,True,
+dv_d03_shared_c_i0000,shared_c,3,2,fixed_grid,True,True,3,3,2,1.007641078392543e-13,3.306382354348898,2,True,0,True,
+dv_d03_shared_c_i0000,shared_c,3,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_shared_c_i0001,shared_c,3,2,full,True,True,2,1,2,4.560192128557455e-16,14.22866315767169,2,True,0,True,
+dv_d03_shared_c_i0001,shared_c,3,2,single_start,True,True,2,1,2,2.442743326327551e-12,1.4578084871172905,2,True,0,True,
+dv_d03_shared_c_i0001,shared_c,3,2,fixed_grid,True,True,3,3,2,7.252258191742598e-17,4.3399622067809105,2,True,0,True,
+dv_d03_shared_c_i0001,shared_c,3,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_shared_c_i0002,shared_c,3,3,full,True,True,2,1,2,5.579067368135151e-16,12.012054394930601,2,True,0,True,
+dv_d03_shared_c_i0002,shared_c,3,3,single_start,True,True,2,1,2,1.520241025548364e-11,1.4660299122333527,2,True,0,True,
+dv_d03_shared_c_i0002,shared_c,3,3,fixed_grid,True,True,3,3,2,3.56514273354316e-16,5.191408969461918,2,True,0,True,
+dv_d03_shared_c_i0002,shared_c,3,3,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_l_shape_i0000,l_shape,3,3,full,True,True,2,2,3,6.787911696477903e-16,15.35024993866682,3,True,0,True,
+dv_d03_l_shape_i0000,l_shape,3,3,single_start,True,True,2,3,3,8.992565569514352e-16,3.701058641076088,3,True,0,True,
+dv_d03_l_shape_i0000,l_shape,3,3,fixed_grid,True,True,3,3,3,4.681474315538187e-16,8.204745918512344,3,True,0,True,
+dv_d03_l_shape_i0000,l_shape,3,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_l_shape_i0001,l_shape,3,3,full,True,True,2,2,3,2.0330617119744643e-16,11.888192258775234,3,True,0,True,
+dv_d03_l_shape_i0001,l_shape,3,3,single_start,True,True,2,2,3,6.383440386297683e-11,1.216874971985817,3,True,0,True,
+dv_d03_l_shape_i0001,l_shape,3,3,fixed_grid,True,True,3,3,3,3.6848859176785564e-16,6.1658460684120655,3,True,0,True,
+dv_d03_l_shape_i0001,l_shape,3,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_l_shape_i0002,l_shape,3,3,full,True,True,2,2,3,1.8873172434783994e-16,12.012694280594587,3,True,0,True,
+dv_d03_l_shape_i0002,l_shape,3,3,single_start,True,True,2,2,3,3.1885077132148663e-16,0.9411220215260983,3,True,0,True,
+dv_d03_l_shape_i0002,l_shape,3,3,fixed_grid,True,True,3,3,3,6.141820014891907e-16,6.067193664610386,3,True,0,True,
+dv_d03_l_shape_i0002,l_shape,3,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_fully_distinct_i0000,fully_distinct,3,2,full,True,True,2,2,2,4.346996467636888e-16,19.737532515078783,2,True,0,True,
+dv_d03_fully_distinct_i0000,fully_distinct,3,2,single_start,True,True,3,2,2,2.805114875611483e-16,3.182992037385702,2,True,0,True,
+dv_d03_fully_distinct_i0000,fully_distinct,3,2,fixed_grid,True,True,3,3,2,3.036864085916814e-16,8.822895556688309,2,True,0,True,
+dv_d03_fully_distinct_i0000,fully_distinct,3,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_fully_distinct_i0001,fully_distinct,3,3,full,True,True,3,3,3,5.641579325685616e-16,8.739756926894188,3,True,0,True,
+dv_d03_fully_distinct_i0001,fully_distinct,3,3,single_start,True,True,3,3,3,5.641579325685616e-16,1.4729340709745884,3,True,0,True,
+dv_d03_fully_distinct_i0001,fully_distinct,3,3,fixed_grid,True,True,3,3,3,5.641579325685616e-16,6.5216905027627945,3,True,0,True,
+dv_d03_fully_distinct_i0001,fully_distinct,3,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_fully_distinct_i0002,fully_distinct,3,3,full,True,True,3,3,3,7.721936442210599e-15,8.463696777820587,3,True,0,True,
+dv_d03_fully_distinct_i0002,fully_distinct,3,3,single_start,True,True,3,3,3,1.2369495288524347e-13,1.1507436223328114,3,True,0,True,
+dv_d03_fully_distinct_i0002,fully_distinct,3,3,fixed_grid,True,True,3,3,3,7.721936442210599e-15,6.014421012252569,3,True,0,True,
+dv_d03_fully_distinct_i0002,fully_distinct,3,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_random_sparse_i0000,random_sparse,3,3,full,True,True,2,3,3,7.625830991078559e-16,10.75103910639882,3,True,0,True,
+dv_d03_random_sparse_i0000,random_sparse,3,3,single_start,True,True,2,3,3,9.676716796376994e-13,0.9179534390568733,3,True,0,True,
+dv_d03_random_sparse_i0000,random_sparse,3,3,fixed_grid,True,True,3,3,3,8.01159805003066e-16,5.945156384259462,3,True,0,True,
+dv_d03_random_sparse_i0000,random_sparse,3,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_random_sparse_i0001,random_sparse,3,3,full,True,True,3,2,3,7.638019184127585e-16,9.720028020441532,3,True,0,True,
+dv_d03_random_sparse_i0001,random_sparse,3,3,single_start,True,True,3,2,3,1.371288889850226e-14,0.8798706792294979,3,True,0,True,
+dv_d03_random_sparse_i0001,random_sparse,3,3,fixed_grid,True,True,3,3,3,6.001981092012177e-16,5.332636579871178,3,True,0,True,
+dv_d03_random_sparse_i0001,random_sparse,3,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d03_random_sparse_i0002,random_sparse,3,4,full,True,True,3,3,4,7.038176602191609e-16,14.642888579517603,3,True,1,False,
+dv_d03_random_sparse_i0002,random_sparse,3,4,single_start,True,True,3,3,4,8.013143241840101e-13,1.8474672921001911,3,True,1,False,
+dv_d03_random_sparse_i0002,random_sparse,3,4,fixed_grid,True,True,3,3,4,7.038176602191609e-16,8.924558494240046,3,True,1,False,
+dv_d03_random_sparse_i0002,random_sparse,3,4,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_shared_b_i0000,shared_b,4,2,full,True,True,1,2,2,3.468311670524759e-16,4.4555876441299915,2,True,0,True,
+dv_d04_shared_b_i0000,shared_b,4,2,single_start,True,True,1,2,2,4.404535774229243e-15,0.5872558243572712,2,True,0,True,
+dv_d04_shared_b_i0000,shared_b,4,2,fixed_grid,True,True,3,3,2,3.496575150450078e-16,1.4810998998582363,2,True,0,True,
+dv_d04_shared_b_i0000,shared_b,4,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_shared_b_i0001,shared_b,4,2,full,True,True,1,2,2,5.135019900219329e-17,12.025123249739408,2,True,0,True,
+dv_d04_shared_b_i0001,shared_b,4,2,single_start,True,True,1,2,2,1.788464461098201e-16,1.935064371675253,2,True,0,True,
+dv_d04_shared_b_i0001,shared_b,4,2,fixed_grid,True,True,3,3,2,4.5830846615651844e-17,5.840667966753244,2,True,0,True,
+dv_d04_shared_b_i0001,shared_b,4,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_shared_b_i0002,shared_b,4,3,full,True,True,1,3,3,3.003871029936885e-16,10.63349036872387,3,True,0,True,
+dv_d04_shared_b_i0002,shared_b,4,3,single_start,True,True,1,3,3,8.050675258039416e-12,1.5095941871404648,3,True,0,True,
+dv_d04_shared_b_i0002,shared_b,4,3,fixed_grid,True,True,3,3,3,3.811577517977138e-16,4.596723426133394,3,True,0,True,
+dv_d04_shared_b_i0002,shared_b,4,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_shared_c_i0000,shared_c,4,2,full,True,True,2,1,2,5.944344705883448e-16,3.5626005344092846,2,True,0,True,
+dv_d04_shared_c_i0000,shared_c,4,2,single_start,True,True,2,1,2,2.197051885575665e-10,0.5044378787279129,2,True,0,True,
+dv_d04_shared_c_i0000,shared_c,4,2,fixed_grid,True,True,3,3,2,4.287843410408774e-16,1.302488248795271,2,True,0,True,
+dv_d04_shared_c_i0000,shared_c,4,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_shared_c_i0001,shared_c,4,2,full,True,True,2,1,2,8.105591949920831e-15,20.44176172837615,2,True,0,True,
+dv_d04_shared_c_i0001,shared_c,4,2,single_start,True,True,3,1,2,1.2007960874694993e-10,4.097656536847353,2,True,0,True,
+dv_d04_shared_c_i0001,shared_c,4,2,fixed_grid,True,True,3,3,2,4.493066090278269e-16,13.054964680224657,2,True,0,True,
+dv_d04_shared_c_i0001,shared_c,4,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_shared_c_i0002,shared_c,4,3,full,True,True,3,1,3,3.194965023527741e-16,16.86908558011055,3,True,0,True,
+dv_d04_shared_c_i0002,shared_c,4,3,single_start,True,True,3,1,3,7.605097492066784e-12,1.6322380788624287,3,True,0,True,
+dv_d04_shared_c_i0002,shared_c,4,3,fixed_grid,True,True,3,3,3,2.9458560742869104e-16,8.64499019831419,3,True,0,True,
+dv_d04_shared_c_i0002,shared_c,4,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_l_shape_i0000,l_shape,4,3,full,True,True,2,2,3,1.108086791429722e-14,31.303717762231827,3,True,0,True,
+dv_d04_l_shape_i0000,l_shape,4,3,single_start,True,True,3,2,3,1.089089019571436e-14,4.825338311493397,3,True,0,True,
+dv_d04_l_shape_i0000,l_shape,4,3,fixed_grid,True,True,3,3,3,7.820186319604791e-15,15.407377149909735,3,True,0,True,
+dv_d04_l_shape_i0000,l_shape,4,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_l_shape_i0001,l_shape,4,3,full,True,True,2,2,3,2.4484295554086504e-16,15.404055465012789,3,True,0,True,
+dv_d04_l_shape_i0001,l_shape,4,3,single_start,True,True,2,2,3,3.707741176505578e-16,1.5414709895849228,3,True,0,True,
+dv_d04_l_shape_i0001,l_shape,4,3,fixed_grid,True,True,3,3,3,3.165562285913893e-16,5.843009024858475,3,True,0,True,
+dv_d04_l_shape_i0001,l_shape,4,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_l_shape_i0002,l_shape,4,3,full,True,True,2,2,3,6.788414071115652e-17,23.857224315404892,3,True,0,True,
+dv_d04_l_shape_i0002,l_shape,4,3,single_start,True,True,2,3,3,7.182963460505209e-15,2.186192724853754,3,True,0,True,
+dv_d04_l_shape_i0002,l_shape,4,3,fixed_grid,True,True,3,3,3,4.406591264383112e-16,10.032047871500254,3,True,0,True,
+dv_d04_l_shape_i0002,l_shape,4,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_fully_distinct_i0000,fully_distinct,4,2,full,True,True,2,2,2,1.4359952776617584e-16,19.09885799139738,2,True,0,True,
+dv_d04_fully_distinct_i0000,fully_distinct,4,2,single_start,True,True,2,2,2,7.486483617468071e-16,2.559376545250416,2,True,0,True,
+dv_d04_fully_distinct_i0000,fully_distinct,4,2,fixed_grid,True,True,3,3,2,1.4359952776617584e-16,8.308318443596363,2,True,0,True,
+dv_d04_fully_distinct_i0000,fully_distinct,4,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_fully_distinct_i0001,fully_distinct,4,3,full,True,True,3,3,3,2.8752059013966435e-16,13.62947291135788,3,True,0,True,
+dv_d04_fully_distinct_i0001,fully_distinct,4,3,single_start,True,True,3,3,3,4.556366596578266e-16,0.5968875773251057,3,True,0,True,
+dv_d04_fully_distinct_i0001,fully_distinct,4,3,fixed_grid,True,True,3,3,3,2.8752059013966435e-16,8.528219573199749,3,True,0,True,
+dv_d04_fully_distinct_i0001,fully_distinct,4,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_fully_distinct_i0002,fully_distinct,4,3,full,True,True,3,3,3,6.210905522243923e-16,22.532612785696983,3,True,0,True,
+dv_d04_fully_distinct_i0002,fully_distinct,4,3,single_start,True,True,3,3,3,4.5851065443484284e-15,3.6387856267392635,3,True,0,True,
+dv_d04_fully_distinct_i0002,fully_distinct,4,3,fixed_grid,True,True,3,3,3,6.210905522243923e-16,15.053929932415485,3,True,0,True,
+dv_d04_fully_distinct_i0002,fully_distinct,4,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_random_sparse_i0000,random_sparse,4,3,full,True,True,2,3,3,2.6680049227786444e-16,18.80235743150115,3,True,0,True,
+dv_d04_random_sparse_i0000,random_sparse,4,3,single_start,True,True,2,3,3,7.135097829765437e-16,1.3818159997463226,3,True,0,True,
+dv_d04_random_sparse_i0000,random_sparse,4,3,fixed_grid,True,True,3,3,3,2.508677166291559e-16,7.528375279158354,3,True,0,True,
+dv_d04_random_sparse_i0000,random_sparse,4,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_random_sparse_i0001,random_sparse,4,3,full,True,True,3,2,3,6.979483816913578e-16,33.65814645960927,3,True,0,True,
+dv_d04_random_sparse_i0001,random_sparse,4,3,single_start,True,True,3,2,3,6.979483816913578e-16,3.601355515420437,3,True,0,True,
+dv_d04_random_sparse_i0001,random_sparse,4,3,fixed_grid,True,True,3,3,3,1.5116640313914176e-15,18.98836711794138,3,True,0,True,
+dv_d04_random_sparse_i0001,random_sparse,4,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d04_random_sparse_i0002,random_sparse,4,4,full,True,True,3,3,4,2.539364443208478e-16,15.043426480144262,4,True,0,True,
+dv_d04_random_sparse_i0002,random_sparse,4,4,single_start,True,True,3,3,4,4.356701548348039e-16,1.021368846297264,4,True,0,True,
+dv_d04_random_sparse_i0002,random_sparse,4,4,fixed_grid,True,True,3,3,4,2.539364443208478e-16,11.003436371684074,4,True,0,True,
+dv_d04_random_sparse_i0002,random_sparse,4,4,no_pruning,False,False,,,,,0.0,4,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_shared_b_i0000,shared_b,5,2,full,True,True,1,2,2,5.736040688817401e-16,10.55129486322403,2,True,0,True,
+dv_d05_shared_b_i0000,shared_b,5,2,single_start,True,True,1,2,2,5.88329304467999e-12,1.494222916662693,2,True,0,True,
+dv_d05_shared_b_i0000,shared_b,5,2,fixed_grid,True,True,3,3,2,8.285214033816864e-17,4.762531999498606,2,True,0,True,
+dv_d05_shared_b_i0000,shared_b,5,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_shared_b_i0001,shared_b,5,2,full,True,True,1,2,2,4.2151905572895123e-16,15.926697209477425,2,True,0,True,
+dv_d05_shared_b_i0001,shared_b,5,2,single_start,True,True,1,3,2,1.2532383016272976e-12,2.643394209444523,2,True,0,True,
+dv_d05_shared_b_i0001,shared_b,5,2,fixed_grid,True,True,3,3,2,1.7420044937174597e-16,5.028110463172197,2,True,0,True,
+dv_d05_shared_b_i0001,shared_b,5,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_shared_b_i0002,shared_b,5,3,full,True,True,1,3,3,1.3006442984994911e-13,55.73633063584566,3,True,0,True,
+dv_d05_shared_b_i0002,shared_b,5,3,single_start,True,True,1,3,3,2.642900206125321e-13,7.212673328816891,3,True,0,True,
+dv_d05_shared_b_i0002,shared_b,5,3,fixed_grid,True,True,3,3,3,1.612999035436299e-16,36.26387260854244,3,True,0,True,
+dv_d05_shared_b_i0002,shared_b,5,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_shared_c_i0000,shared_c,5,2,full,True,True,2,1,2,1.2190598844255246e-16,9.269342172890902,2,True,0,True,
+dv_d05_shared_c_i0000,shared_c,5,2,single_start,True,True,2,1,2,1.2190598844255246e-16,1.3558751195669174,2,True,0,True,
+dv_d05_shared_c_i0000,shared_c,5,2,fixed_grid,True,True,3,3,2,2.85370501269451e-16,3.7357768081128597,2,True,0,True,
+dv_d05_shared_c_i0000,shared_c,5,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_shared_c_i0001,shared_c,5,2,full,True,True,2,1,2,3.555851408374564e-16,6.329936567693949,2,True,0,True,
+dv_d05_shared_c_i0001,shared_c,5,2,single_start,True,True,2,1,2,1.5473296691522406e-09,0.6201503723859787,2,True,0,True,
+dv_d05_shared_c_i0001,shared_c,5,2,fixed_grid,True,True,3,3,2,1.4141566305089138e-16,2.115150861442089,2,True,0,True,
+dv_d05_shared_c_i0001,shared_c,5,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_shared_c_i0002,shared_c,5,3,full,True,True,3,1,3,1.3280243097680828e-14,39.912817902863026,3,True,0,True,
+dv_d05_shared_c_i0002,shared_c,5,3,single_start,True,False,3,3,,0.004464921769656411,6.083793424069881,3,True,,False,"All 9 grids failed; selected minimum-residual grid (3, 3)."
+dv_d05_shared_c_i0002,shared_c,5,3,fixed_grid,True,False,3,3,,0.004357085703215441,20.988395534455776,3,True,,False,Automatic initialization 3 selected: The best multi-start result did not meet residual tolerance.
+dv_d05_shared_c_i0002,shared_c,5,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_l_shape_i0000,l_shape,5,3,full,True,True,2,2,3,3.532777711071292e-16,13.261462666094303,3,True,0,True,
+dv_d05_l_shape_i0000,l_shape,5,3,single_start,True,True,2,2,3,3.8901533142745866e-16,1.0853201486170292,3,True,0,True,
+dv_d05_l_shape_i0000,l_shape,5,3,fixed_grid,True,True,3,3,3,2.0868416449122296e-16,4.686388127505779,3,True,0,True,
+dv_d05_l_shape_i0000,l_shape,5,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_l_shape_i0001,l_shape,5,3,full,True,True,2,2,3,1.8491472112385815e-16,30.703332412987947,3,True,0,True,
+dv_d05_l_shape_i0001,l_shape,5,3,single_start,True,True,2,2,3,1.8491472112385815e-16,3.618718970566988,3,True,0,True,
+dv_d05_l_shape_i0001,l_shape,5,3,fixed_grid,True,True,3,3,3,3.615232963545391e-16,14.669055216014385,3,True,0,True,
+dv_d05_l_shape_i0001,l_shape,5,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_l_shape_i0002,l_shape,5,3,full,True,True,2,2,3,2.7123271323066134e-16,32.96620596572757,3,True,0,True,
+dv_d05_l_shape_i0002,l_shape,5,3,single_start,True,True,2,2,3,5.062745373138777e-16,3.36770885810256,3,True,0,True,
+dv_d05_l_shape_i0002,l_shape,5,3,fixed_grid,True,True,3,3,3,2.924665158544693e-16,14.304605390876532,3,True,0,True,
+dv_d05_l_shape_i0002,l_shape,5,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_fully_distinct_i0000,fully_distinct,5,2,full,True,True,2,2,2,1.3577573269072526e-16,17.476989086717367,2,True,0,True,
+dv_d05_fully_distinct_i0000,fully_distinct,5,2,single_start,True,True,2,2,2,4.072483906156149e-16,1.7193161956965923,2,True,0,True,
+dv_d05_fully_distinct_i0000,fully_distinct,5,2,fixed_grid,True,True,3,3,2,1.909153480008843e-16,7.085580330342054,2,True,0,True,
+dv_d05_fully_distinct_i0000,fully_distinct,5,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_fully_distinct_i0001,fully_distinct,5,3,full,True,True,3,3,3,3.6024616927508543e-16,27.52448470890522,3,True,0,True,
+dv_d05_fully_distinct_i0001,fully_distinct,5,3,single_start,True,True,3,3,3,3.6024616927508543e-16,2.081582747399807,3,True,0,True,
+dv_d05_fully_distinct_i0001,fully_distinct,5,3,fixed_grid,True,True,3,3,3,3.6024616927508543e-16,16.405563235282898,3,True,0,True,
+dv_d05_fully_distinct_i0001,fully_distinct,5,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_fully_distinct_i0002,fully_distinct,5,3,full,True,True,3,3,3,2.5796147231392017e-16,23.350360859185457,3,True,0,True,
+dv_d05_fully_distinct_i0002,fully_distinct,5,3,single_start,True,True,3,3,3,1.0571216774145697e-15,1.761007871478796,3,True,0,True,
+dv_d05_fully_distinct_i0002,fully_distinct,5,3,fixed_grid,True,True,3,3,3,2.5796147231392017e-16,13.718863919377327,3,True,0,True,
+dv_d05_fully_distinct_i0002,fully_distinct,5,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_random_sparse_i0000,random_sparse,5,3,full,True,True,2,3,3,6.142640873440641e-16,32.273665837943554,3,True,0,True,
+dv_d05_random_sparse_i0000,random_sparse,5,3,single_start,True,True,2,3,3,4.01079259970129e-15,1.8739256002008915,3,True,0,True,
+dv_d05_random_sparse_i0000,random_sparse,5,3,fixed_grid,True,True,3,3,3,4.891450056294231e-16,17.387986548244953,3,True,0,True,
+dv_d05_random_sparse_i0000,random_sparse,5,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_random_sparse_i0001,random_sparse,5,3,full,True,True,3,2,3,2.3662898487830213e-16,27.180361181497574,3,True,0,True,
+dv_d05_random_sparse_i0001,random_sparse,5,3,single_start,True,True,3,2,3,7.111048241276483e-16,2.3159057796001434,3,True,0,True,
+dv_d05_random_sparse_i0001,random_sparse,5,3,fixed_grid,True,True,3,3,3,2.5119712821579e-16,8.914852187037468,3,True,0,True,
+dv_d05_random_sparse_i0001,random_sparse,5,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d05_random_sparse_i0002,random_sparse,5,4,full,True,True,3,3,4,2.9167208779930885e-16,20.921086341142654,4,True,0,True,
+dv_d05_random_sparse_i0002,random_sparse,5,4,single_start,True,True,3,3,4,2.9167208779930885e-16,1.4977051317691803,4,True,0,True,
+dv_d05_random_sparse_i0002,random_sparse,5,4,fixed_grid,True,True,3,3,4,2.9167208779930885e-16,10.870513439178467,4,True,0,True,
+dv_d05_random_sparse_i0002,random_sparse,5,4,no_pruning,False,False,,,,,0.0,4,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_shared_b_i0000,shared_b,6,2,full,True,True,1,2,2,2.1851924605950936e-16,11.465927224606276,2,True,0,True,
+dv_d06_shared_b_i0000,shared_b,6,2,single_start,True,True,1,2,2,1.741323454806676e-11,0.9214202053844929,2,True,0,True,
+dv_d06_shared_b_i0000,shared_b,6,2,fixed_grid,True,True,3,3,2,2.029565097407629e-16,3.179338775575161,2,True,0,True,
+dv_d06_shared_b_i0000,shared_b,6,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_shared_b_i0001,shared_b,6,2,full,True,True,1,2,2,3.397348807331471e-16,7.528398275375366,2,True,0,True,
+dv_d06_shared_b_i0001,shared_b,6,2,single_start,True,True,1,2,2,3.397348807331471e-16,0.5704894214868546,2,True,0,True,
+dv_d06_shared_b_i0001,shared_b,6,2,fixed_grid,True,True,3,3,2,6.792186980157658e-16,4.419436305761337,2,True,0,True,
+dv_d06_shared_b_i0001,shared_b,6,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_shared_b_i0002,shared_b,6,3,full,True,True,1,3,3,3.5820810507339197e-16,21.557168759405613,3,True,0,True,
+dv_d06_shared_b_i0002,shared_b,6,3,single_start,True,True,1,3,3,2.1141532926203507e-12,1.3466465920209885,3,True,0,True,
+dv_d06_shared_b_i0002,shared_b,6,3,fixed_grid,True,True,3,3,3,6.156500002765364e-16,14.258394870907068,3,True,0,True,
+dv_d06_shared_b_i0002,shared_b,6,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_shared_c_i0000,shared_c,6,2,full,True,True,2,1,2,5.226297995459728e-16,19.830821074545383,2,True,0,True,
+dv_d06_shared_c_i0000,shared_c,6,2,single_start,True,True,2,1,2,7.734960340068229e-13,3.667276903986931,2,True,0,True,
+dv_d06_shared_c_i0000,shared_c,6,2,fixed_grid,True,True,3,3,2,2.4195266461692986e-16,8.786282286047935,2,True,0,True,
+dv_d06_shared_c_i0000,shared_c,6,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_shared_c_i0001,shared_c,6,2,full,True,True,2,1,2,0.0,10.961913991719484,2,True,0,True,
+dv_d06_shared_c_i0001,shared_c,6,2,single_start,True,True,2,1,2,2.1288847555513924e-15,1.6524875462055206,2,True,0,True,
+dv_d06_shared_c_i0001,shared_c,6,2,fixed_grid,True,True,3,3,2,0.0,4.303384307771921,2,True,0,True,
+dv_d06_shared_c_i0001,shared_c,6,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_shared_c_i0002,shared_c,6,3,full,True,True,3,1,3,1.5475717742377327e-16,22.773596242070198,3,True,0,True,
+dv_d06_shared_c_i0002,shared_c,6,3,single_start,True,True,3,1,3,3.4975769525772037e-16,1.528914675116539,3,True,0,True,
+dv_d06_shared_c_i0002,shared_c,6,3,fixed_grid,True,True,3,3,3,2.898916074722646e-16,12.765443447977304,3,True,0,True,
+dv_d06_shared_c_i0002,shared_c,6,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_l_shape_i0000,l_shape,6,3,full,True,True,2,2,3,3.8709609647046664e-16,7.736320909112692,3,True,0,True,
+dv_d06_l_shape_i0000,l_shape,6,3,single_start,True,True,2,2,3,8.863687561732736e-15,0.7573930695652962,3,True,0,True,
+dv_d06_l_shape_i0000,l_shape,6,3,fixed_grid,True,True,3,3,3,6.293710504355797e-17,2.7354067638516426,3,True,0,True,
+dv_d06_l_shape_i0000,l_shape,6,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_l_shape_i0001,l_shape,6,3,full,True,True,2,2,3,3.230356816358227e-16,25.761419039219618,3,True,0,True,
+dv_d06_l_shape_i0001,l_shape,6,3,single_start,True,True,2,2,3,4.055788423358099e-16,0.9768420681357384,3,True,0,True,
+dv_d06_l_shape_i0001,l_shape,6,3,fixed_grid,True,True,3,3,3,2.9826808461297184e-16,13.355304915457964,3,True,0,True,
+dv_d06_l_shape_i0001,l_shape,6,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_l_shape_i0002,l_shape,6,3,full,True,True,2,2,3,3.426396360763945e-16,33.034450113773346,3,True,0,True,
+dv_d06_l_shape_i0002,l_shape,6,3,single_start,True,True,2,3,3,3.969145404664865e-16,6.301329620182514,3,True,0,True,
+dv_d06_l_shape_i0002,l_shape,6,3,fixed_grid,True,True,3,3,3,3.56326717058853e-16,17.677646294236183,3,True,0,True,
+dv_d06_l_shape_i0002,l_shape,6,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_fully_distinct_i0000,fully_distinct,6,2,full,True,True,2,2,2,2.1922341970201915e-16,32.18439971655607,2,True,0,True,
+dv_d06_fully_distinct_i0000,fully_distinct,6,2,single_start,True,True,2,2,2,2.1922341970201915e-16,4.933931816369295,2,True,0,True,
+dv_d06_fully_distinct_i0000,fully_distinct,6,2,fixed_grid,True,True,3,3,2,3.1816665420389874e-16,15.295456178486347,2,True,0,True,
+dv_d06_fully_distinct_i0000,fully_distinct,6,2,no_pruning,False,False,,,,,0.0,2,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_fully_distinct_i0001,fully_distinct,6,3,full,True,True,3,3,3,2.828292457109628e-16,35.19424072653055,3,True,0,True,
+dv_d06_fully_distinct_i0001,fully_distinct,6,3,single_start,True,False,3,3,,0.00799936446042194,8.115730322897434,3,True,,False,"All 9 grids failed; selected minimum-residual grid (3, 3)."
+dv_d06_fully_distinct_i0001,fully_distinct,6,3,fixed_grid,True,True,3,3,3,2.828292457109628e-16,23.503946848213673,3,True,0,True,
+dv_d06_fully_distinct_i0001,fully_distinct,6,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_fully_distinct_i0002,fully_distinct,6,3,full,True,True,3,3,3,2.2897651536802305e-16,26.163375541567802,3,True,0,True,
+dv_d06_fully_distinct_i0002,fully_distinct,6,3,single_start,True,True,3,3,3,9.445355082936219e-16,1.2726157046854496,3,True,0,True,
+dv_d06_fully_distinct_i0002,fully_distinct,6,3,fixed_grid,True,True,3,3,3,2.2897651536802305e-16,17.10614638403058,3,True,0,True,
+dv_d06_fully_distinct_i0002,fully_distinct,6,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_random_sparse_i0000,random_sparse,6,3,full,True,True,2,3,3,1.9158239190527888e-16,17.22798925638199,3,True,0,True,
+dv_d06_random_sparse_i0000,random_sparse,6,3,single_start,True,True,2,3,3,3.874219269572497e-16,2.878924533724785,3,True,0,True,
+dv_d06_random_sparse_i0000,random_sparse,6,3,fixed_grid,True,True,3,3,3,2.48965698283949e-16,10.449604887515306,3,True,0,True,
+dv_d06_random_sparse_i0000,random_sparse,6,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_random_sparse_i0001,random_sparse,6,3,full,True,True,3,2,3,4.799558048189357e-16,42.94113307073712,3,True,0,True,
+dv_d06_random_sparse_i0001,random_sparse,6,3,single_start,True,True,3,2,3,9.302487605202047e-13,2.3140660636126995,3,True,0,True,
+dv_d06_random_sparse_i0001,random_sparse,6,3,fixed_grid,True,True,3,3,3,7.361187105293294e-16,16.17556919157505,3,True,0,True,
+dv_d06_random_sparse_i0001,random_sparse,6,3,no_pruning,False,False,,,,,0.0,3,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.
+dv_d06_random_sparse_i0002,random_sparse,6,4,full,True,True,3,3,4,6.220867192951234e-16,44.558050625026226,4,True,0,True,
+dv_d06_random_sparse_i0002,random_sparse,6,4,single_start,True,True,3,3,4,8.015081442223983e-16,2.741881188005209,4,True,0,True,
+dv_d06_random_sparse_i0002,random_sparse,6,4,fixed_grid,True,True,3,3,4,6.220867192951234e-16,26.824374057352543,4,True,0,True,
+dv_d06_random_sparse_i0002,random_sparse,6,4,no_pruning,False,False,,,,,0.0,4,True,,False,The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.

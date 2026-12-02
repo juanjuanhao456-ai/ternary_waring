@@ -1,0 +1,29 @@
+{
+  "benchmark": "baseline_native_comparison",
+  "case_count": 27,
+  "chart_priority": [
+    "x",
+    "y",
+    "z"
+  ],
+  "degrees": [
+    3,
+    4,
+    5
+  ],
+  "global_seed": 2026,
+  "max_m": 3,
+  "max_n": 3,
+  "n_starts": 8,
+  "output_dir": "results/reproduced/algebraic-comparison",
+  "paired_out_of_model_policy": "exclude_from_paired_denominator",
+  "ranks": [
+    1,
+    2,
+    3
+  ],
+  "residual_tol": 1e-08,
+  "samples_per_setting": 3,
+  "solver_seed_policy": "global_seed_plus_source_index",
+  "workers": 1
+}

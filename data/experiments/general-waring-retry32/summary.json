@@ -1,0 +1,74 @@
+{
+  "adaptive_multistart": true,
+  "catalecticant_guided_pruning": true,
+  "global_seed": 2050,
+  "n_starts": 32,
+  "optimizer_gtol": 1e-12,
+  "remaining_failure_count": 28,
+  "rescued_by_degree": {
+    "12": {
+      "rescued_count": 9,
+      "rescued_rate": 0.5,
+      "total": 18
+    },
+    "15": {
+      "rescued_count": 6,
+      "rescued_rate": 0.3157894736842105,
+      "total": 19
+    },
+    "3": {
+      "rescued_count": 1,
+      "rescued_rate": 1.0,
+      "total": 1
+    },
+    "5": {
+      "rescued_count": 1,
+      "rescued_rate": 0.5,
+      "total": 2
+    },
+    "8": {
+      "rescued_count": 5,
+      "rescued_rate": 0.5,
+      "total": 10
+    }
+  },
+  "rescued_by_difficulty": {
+    "closer_linear_forms": {
+      "rescued_count": 14,
+      "rescued_rate": 0.358974358974359,
+      "total": 39
+    },
+    "normal": {
+      "rescued_count": 4,
+      "rescued_rate": 0.5714285714285714,
+      "total": 7
+    },
+    "weight_imbalance": {
+      "rescued_count": 4,
+      "rescued_rate": 1.0,
+      "total": 4
+    }
+  },
+  "rescued_by_r": {
+    "2": {
+      "rescued_count": 4,
+      "rescued_rate": 0.5,
+      "total": 8
+    },
+    "3": {
+      "rescued_count": 5,
+      "rescued_rate": 0.35714285714285715,
+      "total": 14
+    },
+    "4": {
+      "rescued_count": 13,
+      "rescued_rate": 0.4642857142857143,
+      "total": 28
+    }
+  },
+  "rescued_count": 22,
+  "residual_tol": 1e-08,
+  "total_failures": 50,
+  "total_runtime_seconds": 12793.286772206426,
+  "workers": 16
+}

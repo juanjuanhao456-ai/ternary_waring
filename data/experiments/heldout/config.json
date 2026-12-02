@@ -1,0 +1,10 @@
+{
+  "case_count": 45,
+  "global_seed": 2027,
+  "max_m": 3,
+  "max_n": 3,
+  "n_starts": 8,
+  "output_dir": "results/reproduced/heldout",
+  "residual_tol": 1e-08,
+  "solver_seed_policy": "case_seed"
+}

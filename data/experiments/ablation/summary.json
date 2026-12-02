@@ -1,0 +1,85 @@
+{
+  "no_pruning_available": false,
+  "no_pruning_unavailable_reason": "The frozen solver has no safe API for disabling support pruning; this variant is intentionally unavailable.",
+  "relative_to_full": {
+    "fixed_grid": {
+      "median_recovered_nnz_delta": 0.0,
+      "median_runtime_seconds_delta": -7.979622386395931,
+      "success_rate_delta": -0.01666666666666672
+    },
+    "full": {
+      "median_recovered_nnz_delta": 0.0,
+      "median_runtime_seconds_delta": 0.0,
+      "success_rate_delta": 0.0
+    },
+    "no_pruning": {
+      "median_recovered_nnz_delta": null,
+      "median_runtime_seconds_delta": null,
+      "success_rate_delta": null
+    },
+    "single_start": {
+      "median_recovered_nnz_delta": 0.0,
+      "median_runtime_seconds_delta": -14.811036860570312,
+      "success_rate_delta": -0.033333333333333326
+    }
+  },
+  "total_cases": 60,
+  "variants": {
+    "fixed_grid": {
+      "available_count": 60,
+      "certified_optimal_count": 58,
+      "certified_optimal_rate": 0.9830508474576272,
+      "max_rank_gap": 1.0,
+      "median_polynomial_residual": 3.036864085916814e-16,
+      "median_rank_gap": 0.0,
+      "median_recovered_nnz": 3.0,
+      "median_runtime_seconds": 8.418269008398056,
+      "rank_gap_evaluable_count": 59,
+      "success_count": 59,
+      "success_rate": 0.9833333333333333,
+      "total": 60
+    },
+    "full": {
+      "available_count": 60,
+      "certified_optimal_count": 59,
+      "certified_optimal_rate": 0.9833333333333333,
+      "max_rank_gap": 1.0,
+      "median_polynomial_residual": 3.5005446907980255e-16,
+      "median_rank_gap": 0.0,
+      "median_recovered_nnz": 3.0,
+      "median_runtime_seconds": 16.397891394793987,
+      "rank_gap_evaluable_count": 60,
+      "success_count": 60,
+      "success_rate": 1.0,
+      "total": 60
+    },
+    "no_pruning": {
+      "available_count": 0,
+      "certified_optimal_count": 0,
+      "certified_optimal_rate": null,
+      "max_rank_gap": null,
+      "median_polynomial_residual": null,
+      "median_rank_gap": null,
+      "median_recovered_nnz": null,
+      "median_runtime_seconds": null,
+      "rank_gap_evaluable_count": 0,
+      "success_count": 0,
+      "success_rate": null,
+      "total": 60
+    },
+    "single_start": {
+      "available_count": 60,
+      "certified_optimal_count": 57,
+      "certified_optimal_rate": 0.9827586206896551,
+      "max_rank_gap": 1.0,
+      "median_polynomial_residual": 1.593003216482981e-15,
+      "median_rank_gap": 0.0,
+      "median_recovered_nnz": 3.0,
+      "median_runtime_seconds": 1.5868545342236757,
+      "rank_gap_evaluable_count": 58,
+      "success_count": 58,
+      "success_rate": 0.9666666666666667,
+      "total": 60
+    }
+  }
+}
